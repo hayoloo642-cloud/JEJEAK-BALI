@@ -7,3 +7,20 @@
 
 # PHPUnit
 /.phpunit.result.cache
+
+# Composer dependencies (install dengan: composer install)
+/vendor/
+
+# Node dependencies & build
+/node_modules/
+/public/build/
+/public/hot
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime
+/storage/*.key
