@@ -1,3 +1,15 @@
+# Jejak Bali — Wisata Lokal & Budaya Bali
+
+[![Tests](https://github.com/hayoloo642-cloud/SARI-Project1/actions/workflows/tests.yml/badge.svg)](https://github.com/hayoloo642-cloud/SARI-Project1/actions/workflows/tests.yml)
+
+> Direktori wisata lokal Bali: **96 destinasi** di 9 kabupaten/kota, panduan etika budaya,
+> kalender 11 hari suci, dan panel admin. Laravel 13 · PHP 8.3 · MySQL ·
+> **57 test lulus (1.353 assertion)**.
+
+📄 [Panduan Kontribusi](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Panduan Presentasi](docs/Panduan-Presentasi-Jejak-Bali-v2.pdf) · [Desain Figma](https://www.figma.com/design/96lUtiDQ3rRgJJYRFYqkx7)
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
