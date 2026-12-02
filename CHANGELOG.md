@@ -60,5 +60,5 @@ suci, dan panel admin.
 - Inisialisasi proyek Laravel, struktur awal aplikasi, dan push pertama ke
   GitHub (`ee692a7`).
 
-[1.0.0]: https://github.com/hayoloo642-cloud/SARI-Project1/releases/tag/v1.0.0
-[0.1.0]: https://github.com/hayoloo642-cloud/SARI-Project1/commits/main
+[1.0.0]: https://github.com/hayoloo642-cloud/JEEAK-BALI/releases/tag/v1.0.0
+[0.1.0]: https://github.com/hayoloo642-cloud/JEEAK-BALI/commits/main

@@ -1,6 +1,6 @@
 # Jejak Bali — Wisata Lokal & Budaya Bali
 
-[![Tests](https://github.com/hayoloo642-cloud/SARI-Project1/actions/workflows/tests.yml/badge.svg)](https://github.com/hayoloo642-cloud/SARI-Project1/actions/workflows/tests.yml)
+[![Tests](https://github.com/hayoloo642-cloud/JEEAK-BALI/actions/workflows/tests.yml/badge.svg)](https://github.com/hayoloo642-cloud/JEEAK-BALI/actions/workflows/tests.yml)
 
 > Direktori wisata lokal Bali: **96 destinasi** di 9 kabupaten/kota, panduan etika budaya,
 > kalender 11 hari suci, dan panel admin. Laravel 13 · PHP 8.3 · MySQL ·
