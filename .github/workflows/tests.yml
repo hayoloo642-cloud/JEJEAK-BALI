@@ -12,19 +12,22 @@ concurrency:
 
 jobs:
   phpunit:
-    name: PHPUnit (PHP 8.4 + MySQL 8)
+    name: PHPUnit (PHP 8.4 + MariaDB)
     runs-on: ubuntu-latest
 
+    # MariaDB dipakai agar sama dengan environment pengembangan
+    # (XAMPP/Laragon). Migrasi `wilayah` memakai TEXT DEFAULT '' yang
+    # didukung MariaDB, tetapi ditolak MySQL 8.
     services:
-      mysql:
-        image: mysql:8.0
+      mariadb:
+        image: mariadb:11.4
         env:
-          MYSQL_ROOT_PASSWORD: root
-          MYSQL_DATABASE: jejak_bali_test
+          MARIADB_ROOT_PASSWORD: root
+          MARIADB_DATABASE: jejak_bali_test
         ports:
           - 3306:3306
         options: >-
-          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -proot"
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
           --health-interval=10s
           --health-timeout=5s
           --health-retries=10
@@ -55,7 +58,7 @@ jobs:
           cp .env.example .env
           php artisan key:generate
 
-      - name: Tunggu MySQL siap
+      - name: Tunggu database siap
         run: |
           for i in $(seq 1 30); do
             mysqladmin ping -h 127.0.0.1 -uroot -proot --silent && break
