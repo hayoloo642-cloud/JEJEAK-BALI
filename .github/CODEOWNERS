@@ -1,0 +1,18 @@
+# Pemilik kode — reviewer otomatis untuk Pull Request.
+# Format: pola_path  @username
+
+*                                   @hayoloo642-cloud
+
+# Backend & data
+/app/                               @hayoloo642-cloud
+/database/                          @maheswaridewaayu3-web @hayoloo642-cloud
+/routes/                            @hayoloo642-cloud
+
+# Front-end & tampilan
+/resources/views/                   @rahmacantika2025-ship-it @hayoloo642-cloud
+/public/assets/                     @rahmacantika2025-ship-it @hayoloo642-cloud
+
+# Dokumentasi & rilis
+/docs/                              @hayoloo642-cloud
+/CONTRIBUTING.md                    @hayoloo642-cloud
+/CHANGELOG.md                       @hayoloo642-cloud
