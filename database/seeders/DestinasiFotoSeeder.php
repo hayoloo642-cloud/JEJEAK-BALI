@@ -7,12 +7,7 @@ use Illuminate\Database\Seeder;
 
 class DestinasiFotoSeeder extends Seeder
 {
-    /**
-     * Memasang foto cover dan atribusinya dari manifest hasil
-     * scripts/import-foto-wikimedia.php.
-     *
-     * Idempoten: aman dijalankan berkali-kali.
-     */
+   
     public function run(): void
     {
         $manifestPath = database_path('data/foto-destinasi.json');

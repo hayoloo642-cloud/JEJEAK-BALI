@@ -8,15 +8,7 @@ use Illuminate\Database\Seeder;
 
 class DestinasiTambahanSeeder extends Seeder
 {
-    /**
-     * Melengkapi minimal 10 destinasi per wilayah yang sudah ada di SARI.
-     *
-     * Data disusun dari informasi publik (situs pengelola, dinas pariwisata,
-     * peta OpenStreetMap). Tarif, jam buka, dan kontak dapat berubah —
-     * verifikasi ulang sebelum dipakai untuk transaksi.
-     *
-     * Idempoten: aman dijalankan berkali-kali (updateOrCreate per slug).
-     */
+  
     public function run(): void
     {
         $wilayahIds = Wilayah::pluck('id', 'slug');
@@ -37,12 +29,7 @@ class DestinasiTambahanSeeder extends Seeder
         }
     }
 
-    /**
-     * Data mentah destinasi tambahan.
-     *
-     * Dipakai juga oleh scripts/generate-destinasi-docs.php agar dokumentasi
-     * selalu sinkron dengan data yang di-seed.
-     */
+
     public static function rows(): array
     {
         return array_map(

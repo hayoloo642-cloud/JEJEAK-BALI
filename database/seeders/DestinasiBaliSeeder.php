@@ -8,15 +8,7 @@ use Illuminate\Database\Seeder;
 
 class DestinasiBaliSeeder extends Seeder
 {
-    /**
-     * Melengkapi destinasi untuk tiga wilayah yang belum ada di SARI:
-     * Badung, Denpasar, dan Jembrana.
-     *
-     * Fokus Badung adalah pantai-pantai ikonik Bali selatan, Denpasar
-     * mengangkat wisata kota, dan Jembrana melengkapi Bali barat.
-     *
-     * Idempoten: aman dijalankan berkali-kali (updateOrCreate per slug).
-     */
+
     public function run(): void
     {
         $wilayahIds = Wilayah::pluck('id', 'slug');
