@@ -9,11 +9,6 @@ use Illuminate\Database\Seeder;
 
 class BookmarkSeeder extends Seeder
 {
-    /**
-     * Data asli SARI menunjuk ke akun SARI (user_id 1 & 4) yang tidak ada di
-     * Jejak-Bali, sehingga di sini bookmark dilampirkan ke user pertama yang
-     * tersedia. Dilewati dengan peringatan jika tidak ada user/destinasi.
-     */
     public function run(): void
     {
         $user = User::first();

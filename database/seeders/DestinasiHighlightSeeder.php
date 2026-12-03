@@ -6,11 +6,6 @@ use Illuminate\Database\Seeder;
 
 class DestinasiHighlightSeeder extends Seeder
 {
-    /**
-     * Data asli dari database SARI (live per 19 Nov 2026, terbaru).
-     * Idempoten: aman dijalankan berkali-kali.
-     * Parent id di-resolve dari slug/nama, bukan hardcode id.
-     */
     public function run(): void
     {
 

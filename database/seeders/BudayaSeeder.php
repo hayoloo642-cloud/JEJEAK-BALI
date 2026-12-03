@@ -7,10 +7,7 @@ use Illuminate\Database\Seeder;
 
 class BudayaSeeder extends Seeder
 {
-    /**
-     * Data asli dari database SARI (live per 14 Nov 2026).
-     * Idempoten: aman dijalankan berkali-kali.
-     */
+
     public function run(): void
     {
         $rows = [
