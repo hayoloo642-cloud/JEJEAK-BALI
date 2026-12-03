@@ -7,9 +7,7 @@ use Illuminate\Http\Request;
 
 class AccountController extends Controller
 {
-    /**
-     * Halaman akun pengunjung: profil ringkas + destinasi favorit.
-     */
+    
     public function index(Request $request)
     {
         $bookmarks = Bookmark::with(['destinasi.wilayah'])

@@ -7,9 +7,7 @@ use Illuminate\Http\Request;
 
 class AktivitasController extends Controller
 {
-    /**
-     * GET /aktivitas — daftar semua aktivitas (urut id).
-     */
+    
     public function index()
     {
         return response()->json([
@@ -17,9 +15,7 @@ class AktivitasController extends Controller
         ]);
     }
 
-    /**
-     * POST /aktivitas — tambah aktivitas baru.
-     */
+    
     public function store(Request $request)
     {
         $validated = $request->validate([
@@ -34,9 +30,7 @@ class AktivitasController extends Controller
         ], 201);
     }
 
-    /**
-     * GET /aktivitas/{aktivitas} — detail satu aktivitas.
-     */
+   
     public function show(Aktivitas $aktivitas)
     {
         return response()->json([
@@ -44,9 +38,7 @@ class AktivitasController extends Controller
         ]);
     }
 
-    /**
-     * PUT/PATCH /aktivitas/{aktivitas} — ubah nama aktivitas.
-     */
+   
     public function update(Request $request, Aktivitas $aktivitas)
     {
         $validated = $request->validate([

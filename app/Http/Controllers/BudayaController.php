@@ -8,9 +8,7 @@ use Illuminate\Http\Request;
 class BudayaController extends Controller
 {
 
-    /**
-     * GET /budaya — daftar semua topik budaya.
-     */
+    
     public function index()
     {
         return response()->json([
@@ -18,9 +16,7 @@ class BudayaController extends Controller
         ]);
     }
 
-    /**
-     * POST /budaya — tambah topik budaya baru.
-     */
+
     public function store(Request $request)
     {
         $validated = $request->validate([
@@ -38,9 +34,7 @@ class BudayaController extends Controller
         ], 201);
     }
 
-    /**
-     * GET /budaya/{budaya} — detail satu topik budaya.
-     */
+
     public function show(Budaya $budaya)
     {
         return response()->json([
@@ -48,9 +42,6 @@ class BudayaController extends Controller
         ]);
     }
 
-    /**
-     * PUT/PATCH /budaya/{budaya} — ubah data topik budaya.
-     */
     public function update(Request $request, Budaya $budaya)
     {
         $validated = $request->validate([
@@ -68,9 +59,6 @@ class BudayaController extends Controller
         ]);
     }
 
-    /**
-     * DELETE /budaya/{budaya} — hapus topik budaya.
-     */
     public function destroy(Budaya $budaya)
     {
         $budaya->delete();

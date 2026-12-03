@@ -7,9 +7,7 @@ use Illuminate\Http\Request;
 
 class BookmarkController extends Controller
 {
-    /**
-     * Hanya pemilik bookmark atau admin yang boleh mengakses/mengubahnya.
-     */
+    
     private function autorisasiPemilik(Request $request, Bookmark $bookmark): void
     {
         $user = $request->user();
@@ -19,9 +17,6 @@ class BookmarkController extends Controller
     }
 
 
-    /**
-     * GET /bookmark — semua bookmark (beserta destinasinya).
-     */
     public function index(Request $request)
     {
         $query = Bookmark::with('destinasi')->orderByDesc('created_at');
@@ -34,9 +29,7 @@ class BookmarkController extends Controller
         ]);
     }
 
-    /**
-     * POST /bookmark — simpan destinasi ke favorit (idempoten).
-     */
+   
     public function store(Request $request)
     {
         $validated = $request->validate([
@@ -54,9 +47,7 @@ class BookmarkController extends Controller
         ], 201);
     }
 
-    /**
-     * GET /bookmark/{bookmark} — detail satu bookmark.
-     */
+
     public function show(Request $request, Bookmark $bookmark)
     {
         $this->autorisasiPemilik($request, $bookmark);
@@ -66,9 +57,7 @@ class BookmarkController extends Controller
         ]);
     }
 
-    /**
-     * PUT/PATCH /bookmark/{bookmark} — ubah referensi bookmark.
-     */
+
     public function update(Request $request, Bookmark $bookmark)
     {
         $this->autorisasiPemilik($request, $bookmark);
@@ -85,9 +74,7 @@ class BookmarkController extends Controller
         ]);
     }
 
-    /**
-     * DELETE /bookmark/{bookmark} — hapus bookmark.
-     */
+
     public function destroy(Request $request, Bookmark $bookmark)
     {
         $this->autorisasiPemilik($request, $bookmark);
